@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Source Files\headers">
+      <UniqueIdentifier>{29bea754-a66c-4c33-86e8-25991a1f2160}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\assets">
+      <UniqueIdentifier>{55063318-6983-492d-9524-11e0c575e8d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\imgui">
+      <UniqueIdentifier>{ea12d48c-9337-415b-a074-908de508f56c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\headers\imgui">
+      <UniqueIdentifier>{62647701-acc1-439d-9b98-2eec2b9d494f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="gl.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="inputs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="drawMode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Libs\imgui\imgui_draw.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Libs\imgui\imgui_impl_glfw.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Libs\imgui\imgui_impl_opengl3.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Libs\imgui\imgui_tables.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Libs\imgui\imgui_widgets.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Libs\imgui\imgui_demo.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Libs\imgui\imgui.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="calculations.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\depth.png">
+      <Filter>Source Files\assets</Filter>
+    </Image>
+    <Image Include="assets\color.jpeg">
+      <Filter>Source Files\assets</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="inputs.h">
+      <Filter>Source Files\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="drawMode.h">
+      <Filter>Source Files\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="point.h">
+      <Filter>Source Files\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="mode.h">
+      <Filter>Source Files\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imconfig.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imgui.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imgui_impl_glfw.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imgui_impl_opengl3.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imgui_internal.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imstb_rectpack.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imstb_textedit.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imstb_truetype.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Libs\imgui\imgui_impl_opengl3_loader.h">
+      <Filter>Source Files\headers\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="calculations.h">
+      <Filter>Source Files\headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
